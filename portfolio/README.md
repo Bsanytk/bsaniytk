@@ -1,8 +1,8 @@
-# Abdulrahman — Health-Tech Portfolio
+# bsaniytk — Health-Tech Portfolio
 
 > A professional portfolio showcasing Health-Tech building, Firebase development, and community technology innovation.
 
-[![Deploy Status](https://img.shields.io/badge/Status-Production_Ready-teal?style=flat-square)](https://abdulrahman.dev)
+[![Deploy Status](https://img.shields.io/badge/Status-Production_Ready-teal?style=flat-square)](https://bsaniytk.dev)
 [![Built with](https://img.shields.io/badge/Built_with-React_%2B_Firebase-orange?style=flat-square)](https://react.dev)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](./LICENSE)
 
@@ -191,4 +191,4 @@ MIT License — feel free to use this template for your own portfolio.
 
 ---
 
-*Built by Abdulrahman · Health-Tech Builder · Northern Nigeria*
+*Built by bsaniytk · Health-Tech Builder · Northern Nigeria*

@@ -8,10 +8,10 @@ import { SectionHeader, RevealWrapper } from '../components/ui'
 // import { collection, addDoc, serverTimestamp } from 'firebase/firestore'
 
 const contactInfo = [
-  { icon: FiMail, label: 'Email', value: 'hello@abdulrahman.dev', href: 'mailto:hello@abdulrahman.dev' },
-  { icon: FiGithub, label: 'GitHub', value: 'github.com/abdulrahman', href: 'https://github.com' },
-  { icon: FiLinkedin, label: 'LinkedIn', value: 'linkedin.com/in/abdulrahman', href: 'https://linkedin.com' },
-  { icon: FiTwitter, label: 'Twitter / X', value: '@abdulrahman', href: 'https://twitter.com' },
+  { icon: FiMail, label: 'Email', value: 'ceo@bsaniytk.dev', href: 'mailto:ceo@bsaniytk.dev' },
+  { icon: FiGithub, label: 'GitHub', value: 'github.com/bsaniytk', href: 'https://github.com' },
+  { icon: FiLinkedin, label: 'LinkedIn', value: 'linkedin.com/in/bsaniytk', href: 'https://linkedin.com' },
+  { icon: FiTwitter, label: 'Twitter / X', value: '@bsaniytk', href: 'https://twitter.com' },
 ]
 
 const interests = [

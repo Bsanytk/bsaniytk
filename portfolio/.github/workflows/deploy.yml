@@ -41,4 +41,4 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
-          cname: abdulrahman.dev  # Replace with your custom domain or remove
+          cname: bsaniytk.dev  # Replace with your custom domain or remove

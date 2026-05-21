@@ -45,13 +45,13 @@ export default function Navbar() {
         <Link
           to="/"
           className="flex items-center gap-2 group"
-          aria-label="Abdulrahman — Home"
+          aria-label="bsaniytk — Home"
         >
           <div className="w-8 h-8 rounded-lg bg-teal-600 flex items-center justify-center text-white font-display font-bold text-sm group-hover:bg-teal-500 transition-colors">
             A
           </div>
           <span className="font-display font-semibold text-slate-900 dark:text-white text-sm hidden sm:block">
-            Abdulrahman
+            bsaniytk
           </span>
         </Link>
 

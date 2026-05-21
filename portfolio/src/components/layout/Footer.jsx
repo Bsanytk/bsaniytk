@@ -14,7 +14,7 @@ const socials = [
   { icon: FiGithub, href: 'https://github.com', label: 'GitHub' },
   { icon: FiLinkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
   { icon: FiTwitter, href: 'https://twitter.com', label: 'Twitter' },
-  { icon: FiMail, href: 'mailto:hello@abdulrahman.dev', label: 'Email' },
+  { icon: FiMail, href: 'mailto:ceo@bsaniytk.dev', label: 'Email' },
 ]
 
 export default function Footer() {
@@ -34,7 +34,7 @@ export default function Footer() {
                 A
               </div>
               <span className="font-display font-semibold text-slate-900 dark:text-white">
-                Abdulrahman
+                bsaniytk
               </span>
             </div>
             <p className="text-sm text-slate-500 dark:text-slate-400 max-w-xs leading-relaxed">
@@ -93,7 +93,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="pt-6 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-slate-400 dark:text-slate-600">
-            © {year} Abdulrahman. Built with React + Firebase + Tailwind.
+            © {year} bsaniytk. Built with React + Firebase + Tailwind.
           </p>
           <p className="text-xs text-slate-400 dark:text-slate-600">
             Northern Nigeria · Health-Tech Builder
