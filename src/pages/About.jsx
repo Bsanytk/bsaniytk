@@ -63,14 +63,7 @@ export default function About() {
             >
               {/* Photo placeholder */}
               <div className="card overflow-hidden">
-                <div className="h-72 bg-gradient-to-br from-teal-100 to-teal-50 dark:from-teal-900/30 dark:to-slate-800 flex items-center justify-center">
-                  <div className="text-center">
-                    <div className="w-24 h-24 rounded-full bg-teal-200 dark:bg-teal-800 mx-auto mb-3 flex items-center justify-center">
-                      <span className="text-4xl font-display font-bold text-teal-600 dark:text-teal-400">A</span>
-                    </div>
-                    <p className="text-sm text-slate-400 dark:text-slate-600">Profile photo</p>
-                  </div>
-                </div>
+                <img src="assets/bsaniytk-image/6.jpeg" alt="Sulaiman Babangida Sani" className="w-full h-full object-cover" />
               </div>
 
               {/* Quick info */}

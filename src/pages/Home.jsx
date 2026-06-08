@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { FiArrowRight, FiDownload, FiGithub, FiLinkedin } from 'react-icons/fi'
+import { FiArrowRight, FiDownload, FiGithub, FiLinkedin, FiFacebook } from 'react-icons/fi'
 import { SiFirebase, SiReact, SiTailwindcss, SiJavascript } from 'react-icons/si'
 import { projects } from '../data/projects'
 import ProjectCard from '../components/ui/ProjectCard'
@@ -88,7 +88,7 @@ export default function Home() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-lg text-slate-500 dark:text-slate-400 leading-relaxed max-w-2xl mb-8"
             >
-              I'm a Firebase developer and health-tech builder focused on practical digital systems
+              I'm Sulaiman Babangida Sani, a Firebase developer and health-tech builder focused on practical digital systems
               for healthcare delivery, community marketplaces, and health information access across
               Northern Nigeria and beyond.
             </motion.p>
@@ -162,6 +162,15 @@ export default function Home() {
               className="text-slate-400 hover:text-teal-600 dark:hover:text-teal-400 transition-colors"
             >
               <FiLinkedin size={18} />
+            </a>
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              className="text-slate-400 hover:text-teal-600 dark:hover:text-teal-400 transition-colors"
+            >
+              <FiFacebook size={18} />
             </a>
             <div className="w-px h-16 bg-slate-200 dark:bg-slate-800" />
           </motion.div>
